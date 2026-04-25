@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Master Module</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <span>Module: Induction</span>
+        <button class="close-btn" onclick="toggleSidebar()">❮</button>
+    </div>
+
+    <button class="nav-btn active" onclick="loadSim(0)">1. AC Generator</button>
+    <button class="nav-btn" onclick="loadSim(1)">2. Moving Magnet</button>
+    <button class="nav-btn" onclick="loadSim(2)">3. Loop Entering Field</button>
+    <button class="nav-btn" onclick="loadSim(3)">4. Predict the Graph</button>
+</div>
+
+<div class="main-content">
+    <div class="theory-box">
+        <h2>
+            <button class="open-btn" id="open-btn" onclick="toggleSidebar()">☰</button>
+            <span id="theory-title">AC Generator</span>
+        </h2>
+        <p id="theory-text">
+            Observe how continuous rotation in a magnetic field creates AC.
+        </p>
+    </div>
+
+    <div class="sim-container">
+        <iframe id="sim-frame"></iframe>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
